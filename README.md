@@ -1,6 +1,7 @@
 # list
 
-Personal application directory. All entries live in `backend/data/listweb.md`.
+Personal application directory.
+Im using markdown file for all of my aplication
 
 ## Add an app
 Append a block, put the logo in `frontend/public/logos/`, save, refresh.
